@@ -64,7 +64,7 @@ class Patient(BaseModel):
 
         return age
     
-
+    patient_id: Annotated[str, Field(description="ID of the patient")]
     first_name:Annotated[str,Field(min_length=3, max_length=20, description="user's first name")]
     last_name:Annotated[str,Field(min_length=3, max_length=20, description="user's last name")]
     date_of_birth:date
@@ -74,7 +74,7 @@ class Patient(BaseModel):
     blood_group:BloodGroup
     height_cm:Annotated[float,Field(gt=0)]
     weight_kg:Annotated[float,Field(gt=0)]
-    occupation:Annotated[str|None,Field(min_length=3, max_length=20, default=None)]
+    occupation:Annotated[str|None,Field(min_length=3, max_length=30, default=None)]
     address:Address
     emergency_contact:EmergencyContact
 
