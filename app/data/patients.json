@@ -1,5 +1,6 @@
 {
     "P001": {
+        "patient_id": "P001",
         "first_name": "Vishesh",
         "last_name": "Patel",
         "date_of_birth": "2004-03-12",
@@ -21,7 +22,9 @@
             "name": "Madhav",
             "relationship": "Friend",
             "phone_number": "599599599"
-        }
+        },
+        "age": 22,
+        "bmi": 19.41
     },
     "P002": {
         "patient_id": "P002",
@@ -47,7 +50,7 @@
             "relationship": "Brother",
             "phone_number": "888888888"
         },
-        "bmi": 22.72,
-        "age": 23
+        "age": 23,
+        "bmi": 22.72
     }
 }
