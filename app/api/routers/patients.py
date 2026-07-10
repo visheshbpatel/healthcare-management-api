@@ -56,3 +56,32 @@ def get_patient(patient_id: str):
         )
     
     return patients[patient_id]
+
+
+@router.put(
+    "/{patinet_id}",
+    response_model=PatientResponse,
+    status_code=200
+)
+def update_patient(
+    patient_id:str,
+    patient: PatientCreate):
+
+    patients = load_patients()
+
+    if patient_id not in patients:
+        raise HTTPException(
+            status_code=502,
+            detail="patient not exists"
+        )
+    
+    updated_patient = Patient(
+        patient_id=patient_id,
+        **patient.model_dump()
+    )
+
+    patients[patient_id] = updated_patient.model_dump(mode="json")
+
+    save_patients(patients)
+
+    return updated_patient

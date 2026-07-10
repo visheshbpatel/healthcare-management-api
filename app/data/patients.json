@@ -5,26 +5,26 @@
         "last_name": "Patel",
         "date_of_birth": "2004-03-12",
         "gender": "Male",
-        "email": "vbp@gmail.com",
-        "phone_number": "499499499",
+        "email": "vishesh.updated@gmail.com",
+        "phone_number": "999888777",
         "blood_group": "A+",
         "height_cm": 183.0,
-        "weight_kg": 65.0,
-        "occupation": "Student",
+        "weight_kg": 70.0,
+        "occupation": "Machine Learning Engineer",
         "address": {
-            "street": "599 Baker Street",
+            "street": "101 Silicon Valley Road",
             "city": "Indore",
             "state": "Madhya Pradesh",
             "country": "India",
             "postal_code": "452001"
         },
         "emergency_contact": {
-            "name": "Madhav",
+            "name": "Madhav Verma",
             "relationship": "Friend",
-            "phone_number": "599599599"
+            "phone_number": "888777666"
         },
-        "age": 22,
-        "bmi": 19.41
+        "bmi": 20.9,
+        "age": 22
     },
     "P002": {
         "patient_id": "P002",
