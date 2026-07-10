@@ -1,4 +1,4 @@
-from fastapi import APIRouter
+from fastapi import APIRouter, HTTPException
 
 from app.models.patient import Patient
 from app.schemas.patient import PatientCreate, PatientResponse
@@ -32,13 +32,27 @@ def create_patient(patient: PatientCreate):
         "message": "Patient created successfully"
     }
 
-
-@router.get(
-    "/",
-    response_model=list[PatientResponse]
-)
+2
 def get_patients():
 
     patients = load_patients()
 
     return list(patients.values())
+
+
+@router.get(
+    "/{patient_id}",
+    response_model=PatientResponse,
+    status_code=200
+)
+def get_patient(patient_id: str):
+
+    patients = load_patients()
+
+    if patient_id not in patients:
+        raise HTTPException(
+            status_code=404,
+            detail="patient not found"
+        )
+    
+    return patients[patient_id]
