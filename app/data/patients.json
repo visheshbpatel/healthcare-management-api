@@ -22,5 +22,32 @@
             "relationship": "Friend",
             "phone_number": "599599599"
         }
+    },
+    "P002": {
+        "patient_id": "P002",
+        "first_name": "Madhav",
+        "last_name": "Verma",
+        "date_of_birth": "2002-08-15",
+        "gender": "Male",
+        "email": "madhav@example.com",
+        "phone_number": "999999999",
+        "blood_group": "O+",
+        "height_cm": 178.0,
+        "weight_kg": 72.0,
+        "occupation": "Software Engineer",
+        "address": {
+            "street": "42 MG Road",
+            "city": "Indore",
+            "state": "Madhya Pradesh",
+            "country": "India",
+            "postal_code": "452001"
+        },
+        "emergency_contact": {
+            "name": "Rohan Sharma",
+            "relationship": "Brother",
+            "phone_number": "888888888"
+        },
+        "bmi": 22.72,
+        "age": 23
     }
 }

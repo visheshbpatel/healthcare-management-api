@@ -64,7 +64,7 @@ class Patient(BaseModel):
 
         return age
     
-
+    patient_id: Annotated[str, Field(description="ID of the patient")]
     first_name:Annotated[str,Field(min_length=3, max_length=20, description="user's first name")]
     last_name:Annotated[str,Field(min_length=3, max_length=20, description="user's last name")]
     date_of_birth:date
