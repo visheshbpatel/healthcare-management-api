@@ -85,3 +85,22 @@ def update_patient(
     save_patients(patients)
 
     return updated_patient
+
+
+@router.delete(
+    "/{patient_id}",
+    status_code=204
+)
+def delete_patient(patient_id:str):
+
+    patients = load_patients()
+
+    if patient_id not in patients:
+        raise HTTPException(
+            status_code=404,
+            detail="patient not found"
+        )
+    
+    del patients[patient_id]
+
+    save_patients(patients)

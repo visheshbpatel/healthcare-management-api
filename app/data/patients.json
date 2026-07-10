@@ -1,6 +1,60 @@
 {
     "P001": {
         "patient_id": "P001",
+        "first_name": "Aarav",
+        "last_name": "Sharma",
+        "date_of_birth": "1998-06-15",
+        "gender": "Male",
+        "email": "aarav.sharma@example.com",
+        "phone_number": "9876543210",
+        "blood_group": "B+",
+        "height_cm": 176.0,
+        "weight_kg": 72.0,
+        "occupation": "Software Engineer",
+        "address": {
+            "street": "12 MG Road",
+            "city": "Bhopal",
+            "state": "Madhya Pradesh",
+            "country": "India",
+            "postal_code": "462001"
+        },
+        "emergency_contact": {
+            "name": "Riya Sharma",
+            "relationship": "Sister",
+            "phone_number": "9876501234"
+        },
+        "age": 28,
+        "bmi": 23.24
+    },
+    "P002": {
+        "patient_id": "P002",
+        "first_name": "Sneha",
+        "last_name": "Verma",
+        "date_of_birth": "2001-02-10",
+        "gender": "Female",
+        "email": "sneha.verma@example.com",
+        "phone_number": "9123456780",
+        "blood_group": "O+",
+        "height_cm": 164.0,
+        "weight_kg": 58.0,
+        "occupation": "Teacher",
+        "address": {
+            "street": "45 Nehru Nagar",
+            "city": "Indore",
+            "state": "Madhya Pradesh",
+            "country": "India",
+            "postal_code": "452001"
+        },
+        "emergency_contact": {
+            "name": "Rajesh Verma",
+            "relationship": "Father",
+            "phone_number": "9988776655"
+        },
+        "age": 25,
+        "bmi": 21.56
+    },
+    "P003": {
+        "patient_id": "P001",
         "first_name": "Vishesh",
         "last_name": "Patel",
         "date_of_birth": "2004-03-12",
@@ -26,7 +80,7 @@
         "bmi": 20.9,
         "age": 22
     },
-    "P002": {
+    "P004": {
         "patient_id": "P002",
         "first_name": "Madhav",
         "last_name": "Verma",
