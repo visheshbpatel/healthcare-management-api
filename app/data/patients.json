@@ -1,0 +1,26 @@
+{
+    "P001": {
+        "first_name": "Vishesh",
+        "last_name": "Patel",
+        "date_of_birth": "2004-03-12",
+        "gender": "Male",
+        "email": "vbp@gmail.com",
+        "phone_number": "499499499",
+        "blood_group": "A+",
+        "height_cm": 183.0,
+        "weight_kg": 65.0,
+        "occupation": "Student",
+        "address": {
+            "street": "599 Baker Street",
+            "city": "Indore",
+            "state": "Madhya Pradesh",
+            "country": "India",
+            "postal_code": "452001"
+        },
+        "emergency_contact": {
+            "name": "Madhav",
+            "relationship": "Friend",
+            "phone_number": "599599599"
+        }
+    }
+}
